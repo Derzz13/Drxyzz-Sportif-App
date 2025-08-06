@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DrxyzzSoloEra - List Products</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+  <style>
+  body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: linear-gradient(-45deg, #000000, #ffffff, #2e2e2e, #000000);
+  background-size: 400% 400%;
+  animation: blackWhiteGray 12s ease infinite;
+}
+
+@keyframes blackWhiteGray {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes grayDarkRedGray {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Animasi latar gradasi abu gelap ke merah */
+@keyframes darkGrayToRed {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Animasi background abu-merah-hitam */
+@keyframes grayRedBlack {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background-size: 300% 300%;
+  animation: redBlackBackground 12s ease infinite;
+}
+
+/* Animasi latar merah-hitam */
+@keyframes redBlackBackground {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  animation: redWhiteBackground 12s ease infinite;
+  background-size: 300% 300%;
+}
+
+/* Animasi gradasi merah-putih bergerak */
+@keyframes redWhiteBackground {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.hero-card {
+  padding-top: 80px; /* agar tidak tertutup navbar */
+}
+.top-navbar {
+  width: 100%;
+  background-color: #000; /* Bar hitam */
+  padding: 12px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-title {
+  font-size: 1.2em;
+  font-weight: 700;
+  font-family: 'Orbitron', sans-serif;
+  white-space: nowrap;
+}
+
+/* Gradasi putih - merah - hitam dengan animasi bergerak */
+.animated-navbar-gradient {
+  background: linear-gradient(270deg, #ff0000, #ffffff, #ff0000);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: animatedNavbarGradient 10s ease infinite;
+}
+
+@keyframes animatedNavbarGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.hero-card {
+  padding-top: 60px; /* tambahkan ini agar tidak tertutup navbar */
+}
+.top-navbar {
+  width: 100%;
+  background-color: #000; /* Bar hitam */
+  padding: 12px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999; /* agar selalu di atas */
+  display: flex;
+  align-items: center;
+}
+
+.navbar-title {
+  font-size: 1.2em;
+  font-weight: 700;
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+}
+.card-description.regular-font {
+  font-family: Arial; /* font biasa */
+  font-weight: 400;        /* bukan bold */
+}
+.contact-box a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1f1f1f; /* 🔹 background abu kehitaman */
+  color: white;
+  font-weight: 600;
+  padding: 14px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-size: 1em;
+  margin-bottom: 16px;
+}
+.footer-text {
+  font-family: sans-serif; /* atau ganti dengan font regular lain jika diinginkan */
+  font-weight: 400; /* regular, tidak bold */
+  font-size: 1.1em; /* ukuran disesuaikan agar terlihat halus */
+  color: #ccc;
+}
+.btn-group-box {
+  background-color: #2b2b2b;
+  padding: 20px;
+  margin: 30px auto;
+  max-width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.btn-group-box button {
+  background-color: #444;
+  color: #fff;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 0 transparent;
+}
+
+.btn-group-box button:hover {
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.4), 0 0 20px rgba(100, 200, 255, 0.5);
+  transform: scale(1.05);
+  background-color: #555;
+}
+.btn-group-box {
+  background-color: transparent;
+  padding: 20px;
+  margin: 30px auto;
+  max-width: 500px;
+  border-radius: 20px;
+  box-shadow: none;
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn-group-box button:hover {
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.4), 0 0 20px rgba(100, 200, 255, 0.5);
+  transform: scale(1.05);
+  background-color: #555;
+}
+.btn-group-box {
+  background-color: transparent !important; /* pakai !important jika perlu */
+  box-shadow: none !important;
+  border: none;
+}
+.animated-gradient {
+  background: linear-gradient(270deg, #aaa, #000, #fff, #000, #aaa);
+  background-size: 800% 800%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: animatedTextGradient 8s linear infinite;
+}
+
+@keyframes animatedTextGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 50% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.gray-gradient-text {
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+}
+.hero-card {
+  background-color: #2b2b2b;
+  border-radius: 16px;
+  padding: 16px;
+  margin: 20px auto;
+  width: 85%;
+  max-width: 50px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+align-items: center;
+}
+
+.hero-card .profile-circle {
+  width: 50px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+  box-shadow: 0 0 5px rgba(255,255,255,0.05);
+}
+
+.hero-card .card-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-card .card-description {
+  font-size: 0.95rem;
+  color: #ccc;
+  line-height: 1.4;
+}.hero-card {
+  background-color: #2b2b2b;
+  border-radius: 16px;
+  padding: 20px;
+  margin: 40px auto;
+  max-width: 50px;
+  box-shadow: 0 0 20px rgba(128, 128, 128, 0.2);
+  text-align: left;
+}
+
+.hero-card .profile-circle {
+  width: 50%;
+  max-width: 50%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-bottom: 15px;
+  box-shadow: 0 0 8px rgba(255,255,255,0.05);
+}
+
+.hero-card .card-title {
+  font-size: 1.5em;
+  font-weight: 700;
+  margin-bottom: 10px;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-card .card-description {
+  font-size: 1em;
+  color: #ccc;
+  line-height: 1.5em;
+}
+.hero-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #2b2b2b; /* Abu kehitaman */
+  border-radius: 16px;
+  padding: 30px 20px;
+  margin: 40px auto;
+  max-width: 400px;
+  box-shadow: 0 0 20px rgba(128, 128, 128, 0.2);
+  text-align: center;
+}
+
+.hero-card .profile-circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  box-shadow: 0 0 10px rgba(255,255,255,0.1);
+}
+
+.hero-card .site-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-card p {
+  font-size: 1em;
+  color: #ccc;
+  margin: 0;
+}
+.hero-box-small {
+  background-color: #2b2b2b; /* Abu kehitaman */
+  border-radius: 20px;
+  padding: 40px 20px;
+  margin: 40px auto;
+  max-width: 400px; /* ✅ Ukuran kotak dikecilkan */
+  text-align: center;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.05);
+  position: relative;
+}
+.hero-box {
+  background-color: #2b2b2b; /* Abu kehitaman */
+  border-radius: 20px;
+  margin: 40px 20px 20px;
+  padding: 60px 20px 40px;
+  position: relative;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-box .profile-circle {
+  position: absolute;
+  top: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 4px solid #1f1f1f;
+  background-color: #2b2b2b;
+}.footer-icons a {
+  color: #fff;
+}
+.footer {
+  text-align: center;
+  background: transparent;
+  padding: 30px 10px;
+  color: #999; /* atau white jika latarnya gelap */
+}
+
+.contact-subtext {
+  font-family: sans-serif;     /* Regular default font */
+  font-weight: 400;            /* Tidak bold */
+  font-size: 1.10em;           /* Lebih kecil */
+  color: #ffffff;              /* Warna putih */
+  margin-bottom: 25px;
+}
+
+  background: linear-gradient(to right, #000000, #888888, #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  color: #ccc; /* fallback agar tetap terbaca */
+}
+
+.site-title {
+  font-size: 2.0rem;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  color: #ccc;
+  font-size: 1.5rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-s a:hover {
+  transform: scale(1.2);
+  color: #fff;
+}
+.site-title {
+  font-size: 1.1rem;        /* ✅ Ukuran diperkecil */
+  font-weight: 600;         /* ✅ Reguler bold (tidak terlalu tebal) */
+  font-family: sans-serif;  /* ✅ Font regular */
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.profile-circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 20px;
+  display: block;
+  box-shadow: 0 0 10px rgba(255,255,255,0.2);
+}
+    /* SECTION OUR TEAM */
+.team {
+  padding: 60px 20px;
+  background: transparent; /* atau bisa dihapus baris ini */
+  text-align: center;
+}
+
+/* WRAPPER JUDUL UNTUK GARIS */
+.our-team-title-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+/* GARIS PANJANG DI ATAS JUDUL */
+.our-team-title-wrapper::before {
+  content: "";
+  width: 200px; /* panjang garis */
+  height: 4px;
+  background: linear-gradient(to right, #444, #999, #444);
+  border-radius: 2px;
+  margin-bottom: 20px;
+}
+
+/* JUDUL */
+.our-team-section h2 {
+  color: #e0e0e0;
+  font-size: 2.5em;
+  margin: 0;
+}
+
+/* SUB JUDUL (jika ada) */
+.our-team-section .subtitle {
+  color: #aaa;
+  font-size: 1em;
+  margin-top: 10px;
+  margin-bottom: 40px;
+}
+
+/* KARTU TEAM */
+.team-member-card {
+  background-color: #1f1f1f; /* Abu-abu gelap */
+  border: 1px solid #444;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 0 auto 20px;
+  max-width: 500px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+  text-align: left;
+}
+
+/* ISI KARTU */
+.team-member h3 {
+  color: #ccc;
+  margin: 0 0 5px;
+}
+
+.team-member .role {
+  color: #999;
+  font-size: 0.95em;
+  margin-bottom: 10px;
+}
+
+.team-member p {
+  color: #bbb;
+  font-size: 0.95em;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.social-icons a {
+  color: #bbb;
+  font-size: 1.2em;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.social-icons a:hover {
+  color: #fff;
+  transform: scale(1.1);
+}
+@media (max-width: 768px) {
+  .our-team-section {
+    padding: 40px 15px;
+  }
+
+  .our-team-title-wrapper::before {
+    width: 150px;
+  }
+
+  .our-team-section h2 {
+    font-size: 2em;
+  }
+
+  .our-team-section .subtitle {
+    font-size: 0.95em;
+  }
+
+  .team-member-card {
+    padding: 16px;
+    max-width: 100%;
+  }
+
+  .team-member h3 {
+    font-size: 1.1em;
+  }
+
+  .team-member .role {
+    font-size: 0.9em;
+  }
+
+  .team-member p {
+    font-size: 0.9em;
+  }
+
+  .social-icons {
+    gap: 8px;
+  }
+
+  .social-icons a {
+    font-size: 1em;
+  }
+}
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeSlideUp 0.8s ease forwards;
+  animation-delay: var(--delay, 0s);
+}
+@media (max-width: 480px) {
+  .our-team-title-wrapper::before {
+    width: 100px;
+  }
+
+  .our-team-section h2 {
+    font-size: 1.7em;
+  }
+
+  .team-member-card {
+    padding: 14px;
+  }
+
+  .team-member p {
+    font-size: 0.85em;
+  }
+}
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background-size: 400% 400%;
+  animation: animateDarkGray 5s ease infinite;
+  color: #ffffff;
+}
+
+@keyframes animateDarkGray {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+    .hero {
+      padding: 80px 20px;
+      text-align: center;
+      background-color: #1f1f1f; /* Abu-abu gelap */
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      color: #ccc;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    h1, h2, h3, h4, p {
+      text-shadow: 1px 1px 3px rgba(128, 128, 128, 0.5);
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #aaa;
+      font-size: 1em;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      background-color: #1f1f1f; /* Abu-abu gelap */
+      border-radius: 16px;
+      margin: 20px 0;
+      box-shadow: 0 0 20px rgba(128, 128, 128, 0.2);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 35px rgba(255, 255, 255, 0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-title {
+      font-size: 1.5em;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .card-title.gray-glow {
+      text-shadow: 0 0 6px rgba(255,255,255,0.2);
+    }
+
+    .card-description {
+      font-size: 1em;
+      color: #ccc;
+      margin-bottom: 20px;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .price {
+      font-size: 1.1em;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    .buy-btn {
+      padding: 10px 18px;
+      background-color: #333;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+
+    .buy-btn:hover {
+      background-color: #555;
+    }
+
+    #contact {
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .contact-box {
+      max-width: 400px;
+      margin: 0 auto;
+      padding: 30px;
+      background-color: transparent; /* Abu-abu gelap */
+      border-radius: 16px;
+    }
+
+    .contact-box a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  padding: 14px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-size: 1em;
+  margin-bottom: 16px;
+}
+
+    .contact-box a:hover {
+      background: #555;
+    }
+
+    .contact-box img {
+      margin-right: 10px;
+    }
+
+    .team-section {
+      background: radial-gradient(circle at top, #1f1f2f, #121220);
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .team-section h1 {
+      font-size: 2.5em;
+      color: #ff66cc;
+      margin-bottom: 10px;
+    }
+
+    .team-section p {
+      color: #bbb;
+      margin-bottom: 40px;
+      font-size: 1em;
+    }
+
+    .team-card {
+      background: #1c1c2b;
+      border-left: 4px solid #8e44ad;
+      border-radius: 16px;
+      padding: 20px;
+      margin: 0 auto 20px;
+      max-width: 500px;
+      color: #eee;
+      text-align: left;
+      box-shadow: 0 0 20px rgba(128, 0, 128, 0.2);
+    }
+
+    .team-card img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-right: 16px;
+    }
+
+    .team-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .team-header h3 {
+      margin: 0;
+      font-size: 1.2em;
+    }
+
+    .team-header span {
+      font-size: 0.9em;
+      color: #bb66ff;
+      margin-left: 10px;
+    }
+
+    .team-card p {
+      margin: 10px 0;
+      font-size: 0.95em;
+      color: #ccc;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .social-icons a {
+      color: #bbb;
+      font-size: 1.2em;
+      transition: color 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #fff;
+    }
+
+    .btn-view {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.btn-view button {
+  padding: 14px 30px;
+  font-size: 1.1em;
+  border: 2px solid #888;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #1a1a1a, #111);
+  color: #fff;
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-view button:hover {
+  background: linear-gradient(90deg, #2e2e2e, #1a1a1a);
+  box-shadow: 0 0 18px rgba(255, 255, 255, 0.15);
+  border-color: #ccc;
+}
+  </style>
+</head>
+<body>
+
+<!-- Top Navbar -->
+<div class="top-navbar">
+  <div class="navbar-title animated-navbar-gradient">DrxyzzSoloEra</div>
+</div>
+
+  <!-- Hero Section -->
+<section class="hero-card">
+  <img src="https://files.catbox.moe/rl14dn.jpg" alt="Profile" class="profile-circle" />
+  <h1 class="animated-gradient">DrxyzzSoloEra</h1>
+  <div class="card-description regular-font">
+  CLICK TOMBOL VIEW PRODUCTS UNTUK MEMUNCULKAN LIST PRODUK DRXZZ<br>@DrxyzzSoloEra
+</div>
+</section>
+
+  <div class="btn-group-box">
+  <!-- View Product Button -->
+  <div class="btn-view">
+    <button id="toggleBtn" onclick="showProducts()">View Products</button>
+  </div>
+
+  <!-- Contact Us Button -->
+  <div class="btn-view">
+    <a href="#contact">
+      <button>Contact Us</button>
+    </a>
+  </div>
+</div>
+
+  <!-- Our Products -->
+<div class="container" id="product-section" style="display: none;">
+  <h1 class="gray-glow" style="text-align: center;">Our Products</h1>
+  <p class="subtitle">Premium tools designed to give you the competitive edge you need</p>
+
+  <!-- Product 1 -->
+  <div class="card">
+    <img src="https://files.catbox.moe/rl14dn.jpg" alt="DrxyzzSoloEra">
+    <div class="card-content">
+      <div class="card-title gray-glow">MURID BAN WA</div>
+      <div class="card-description">1.Bisa Open Jasa Ban</p>
+      2.Dapat Apk Cek Ban</p>
+      3.Dapat Apk Fc/Face Chat</p>
+      4.Dapat Mt New</p>
+      5.Full Tutor</p>
+      </div>
+      <div class="card-footer">
+        <span class="price">Rp 15.000</span>
+        <a href="https://t.me/DrxyzzSoloEra" class="buy-btn" target="_blank">Buy Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product 2 -->
+  <div class="card">
+    <img src="https://files.catbox.moe/rl14dn.jpg" alt="DrxyzzSoloEra">
+    <div class="card-content">
+      <div class="card-title gray-glow">OPEN PARTNER BAN</div>
+      <div class="card-description">1.Bisa Open Jasa Ban</p>
+      2.Bisa Open Murid Ban</p>
+      3.Dapat Apk Cek Ban Kece</p>
+      4.Dapat Mt Anti Ampas</p>
+      5.Full Tutor</p>
+      </div>
+      <div class="card-footer">
+        <span class="price">Rp 25.000</span>
+        <a href="https://t.me/DrxyzzSoloEra" class="buy-btn" target="_blank">Buy Now</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- Our Team Section -->
+<section class="our-team-section">
+  <div class="our-team-title-wrapper">
+    <h2>Our Team</h2>
+  </div>
+  <p class="subtitle">Meet the experts behind DrxyzzSoloEra</p>
+
+  <div class="team-member-card">
+    <div class="team-member">
+      <h3>DrxyzzSoloEra</h3>
+      <div class="role">Lead Developer & Founder</div>
+      <p>Game and software development specialist with a passion for crafting seamless and visually appealing UI.</p>
+      <div class="social-icons">
+  <a href="https://6283198344346" target="_blank" aria-label="FA-WHATSAPP">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+    </div>
+  </div>
+</section>
+</section>
+
+  <!-- Contact -->
+  <div id="contact">
+    <h1 class="gray-glow">Contact Us</h1>
+    <p class="contact-subtext">Get in touch with our team for support or inquiries</p>
+    <div class="contact-box">
+      <a href="https://wa.me/628319834446" target="_blank">
+        <img src="https://img.icons8.com/ios-filled/24/cccccc/whatsapp.png" alt="WhatsApp" />
+        WhatsApp
+      </a>
+      <a href="https://t.me/DrxyzzSoloEra" target="_blank">
+        <img src="https://img.icons8.com/ios-filled/24/cccccc/telegram-app.png" alt="Telegram" />
+        Telegram
+      </a>
+    </div>
+  </div>
+
+  <script>
+    function showProducts() {
+  const section = document.getElementById("product-section");
+  const toggleBtn = document.getElementById("toggleBtn");
+
+  if (section.style.display === "none" || section.style.display === "") {
+    section.style.display = "block";
+    toggleBtn.textContent = "Hide Product";
+  } else {
+    section.style.display = "none";
+    toggleBtn.textContent = "View Product";
+  }
+}
+  </script>
+<script>
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        observer.unobserve(entry.target);
+      }
+    });
+  });
+
+  document.querySelectorAll('.animate-fade-in').forEach(el => {
+    observer.observe(el);
+  });
+</script>
+
+<style>
+  <style>
+  /* Efek Fade-In */
+  .animate-fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .animate-fade-in.in-view {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Efek Slide-In from Left */
+  .animate-slide-left {
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .animate-slide-left.in-view {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  /* Efek Slide-In from Right */
+  .animate-slide-right {
+    opacity: 0;
+    transform: translateX(50px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .animate-slide-right.in-view {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  /* Efek Zoom-In */
+  .animate-zoom-in {
+    opacity: 0;
+    transform: scale(0.8);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .animate-zoom-in.in-view {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  /* Efek Fade + Scale */
+  .animate-fade-scale {
+    opacity: 0;
+    transform: translateY(20px) scale(0.9);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .animate-fade-scale.in-view {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  /* Efek Bounce Up */
+  .animate-bounce-up {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 0.6s ease;
+  }
+
+  .animate-bounce-up.in-view {
+    opacity: 1;
+    transform: translateY(0);
+    animation: bounce 0.6s ease;
+  }
+
+  @keyframes bounce {
+    0%   { transform: translateY(20px); }
+    50%  { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+  }
+</style>
+<script>
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        observer.unobserve(entry.target);
+      }
+    });
+  });
+
+  document.querySelectorAll('.animate-fade-in, .animate-slide-left, .animate-slide-right, .animate-zoom-in, .animate-fade-scale, .animate-bounce-up')
+    .forEach(el => observer.observe(el));
+</script>
+<footer class="footer">
+  <div class="footer-brand">DrxyzzSoloEra</div>
+  <p class="footer-text">© 2025 DrxyzzSoloEra. All rights reserved.</p>
+  <div class="footer-icons">
+    <a href="#"><i class="fab fa-tiktok"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-youtube"></i></a>
+  </div>
+</footer>
+</body>
+</html>
